@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { BrowserFrame } from '../components/Frames'
 import { Reveal } from '../components/Reveal'
 import { Dumbbell, Flame, UserCircle, Users } from '../components/icons'
+import { Wordmark } from '../components/Logo'
 import { Eyebrow } from '../components/SectionHeading'
 import { BadgeUnlockScreen, ChallengeScreen, MemberDashboard, QrScanScreen, RewardsScreen } from '../components/mockups/MemberScreens'
 import { CommunityFeed } from '../components/mockups/CommunityFeed'
@@ -101,7 +102,7 @@ export function Showcase() {
                   {/* companion panel */}
                   <div className="hidden min-w-0 flex-1 flex-col border-l border-ink/6 sm:flex">
                     <div className="flex items-center justify-between px-4 pt-4">
-                      <p className="font-display text-[14px] font-bold tracking-tight">bluarena</p>
+                      <Wordmark className="text-[14px] font-bold" />
                       <p className="font-mono text-[9px] tracking-widest text-slate uppercase">{active === 'community' ? 'Your day' : 'Your gym community'}</p>
                     </div>
                     <div className="min-h-0 flex-1 overflow-hidden">{active === 'community' ? <MemberDashboard /> : <CommunityFeed compact />}</div>

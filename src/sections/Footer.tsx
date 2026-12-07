@@ -1,4 +1,4 @@
-import markImg from '../assets/b-bull-mark.png'
+import { Wordmark } from '../components/Logo'
 import { Instagram, LinkedIn, Mail, Pin, Pinterest } from '../components/icons'
 
 const cols = [
@@ -12,10 +12,7 @@ export function Footer() {
     <footer id="contact" className="bg-ink text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 pt-20 pb-10 sm:px-8 lg:grid-cols-[1.4fr_2fr]">
         <div>
-          <span className="inline-flex items-center gap-2">
-            <img src={markImg} alt="" width={162} height={164} className="h-9 w-auto" />
-            <span className="font-display text-[26px] leading-none font-extrabold tracking-[-0.04em] text-white">bluarena</span>
-          </span>
+          <Wordmark tone="white" className="text-[26px]" />
           <p className="mt-5 max-w-xs font-display text-xl font-semibold text-white/85">Beyond Fitness. Built on Community.</p>
           <ul className="mt-6 flex flex-col gap-2 text-sm text-white/55">
             <li className="flex items-center gap-2">
@@ -69,8 +66,8 @@ export function Footer() {
         <p>© {new Date().getFullYear()} Bluarena. All rights reserved.</p>
         <p>Where fitness becomes a community.</p>
       </div>
-      <p aria-hidden="true" className="overflow-hidden text-center font-display text-[22vw] leading-[0.75] font-extrabold tracking-[-0.06em] text-white/[0.04] select-none">
-        bluarena
+      <p aria-hidden="true" className="overflow-visible px-6 pb-8 text-center select-none">
+        <Wordmark tone="ghost" className="text-[13vw] leading-[0.8] tracking-[-0.06em]" />
       </p>
     </footer>
   )
