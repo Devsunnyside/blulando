@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '../components/Button'
+import { Wordmark } from '../components/Logo'
 import markImg from '../assets/b-bull-mark.png'
 import { ArrowRight, Close, Menu } from '../components/icons'
 import { useModal } from '../lib/modal'
@@ -57,10 +58,7 @@ export function Navbar() {
     >
       <nav aria-label="Primary" className="mx-auto grid h-[72px] max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-4 px-5 sm:px-8">
                 <a href="#home" aria-label="Bluarena home" className="col-start-2 row-start-1 shrink-0">
-          <span className="inline-flex items-center gap-2">
-            <img src={markImg} alt="" width={162} height={164} className="h-9 w-auto" />
-            <span className="font-display text-[26px] leading-none font-extrabold tracking-[-0.04em] text-ink">bluarena</span>
-          </span>
+          <Wordmark className="text-[26px]" />
         </a>
         <ul className="col-start-1 row-start-1 hidden items-center gap-0.5 lg:flex">
           {navLinks.map((l) => (
